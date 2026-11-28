@@ -1,0 +1,1 @@
+GitHub 업로드용 파일입니다. ZIP 자체를 저장소에 올리지 말고 압축을 푼 뒤 index.html, main.py, requirements.txt, Dockerfile, render.yaml 파일 5개를 저장소 최상위에 업로드하세요. 이 MVP는 내 영상의 여러 구간을 잘라 MP4로 이어 붙이는 기본 편집입니다. 레퍼런스 AI 분석, 자동 자막/음악/스타일 복제는 아직 구현되지 않았습니다. Render 배포 후 요금이 발생할 수 있습니다.

@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: tiar-ai-studio
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /health
